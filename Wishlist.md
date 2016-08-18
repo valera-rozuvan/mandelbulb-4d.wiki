@@ -85,28 +85,28 @@
       - https://launchpad.net/glsl-transform-feedback
       - https://www.opengl.org/wiki/Transform_Feedback
       - https://www.khronos.org/opencl/
-  - Lighting - global illumination, approximation
-    - Implement different modes:
-      - Faster renders for preview and navigation through the scene
-        - Ambient occlusion
-        - Phong shading
-      - Very high quality for the end result render
-        - Photon mapping
-          - https://en.wikipedia.org/wiki/Photon_mapping
-  - More realistic depth of field
-    - Use a realistic camera model, not a pinhole model
-      - “A Realistic Camera Model for Computer Graphics”, Craig Kolb, Don Mitchell, Pat Hanrahan [1995] http://dl.acm.org/citation.cfm?id=218463
-      - “Camera Models and Optical Systems Used in Computer Graphics: Part I, Object-Based Techniques”, https://people.eecs.berkeley.edu/~barsky/VisRendPapers/survey1.pdf
-      - “Camera Models and Optical Systems Used in Computer Graphics: Part II, Image-Based Techniques”, https://people.eecs.berkeley.edu/~barsky/VisRendPapers/survey2.pdf
-  - Selectable rendering modes
-  - It should be possible to configure the Navigator renderer so that it matches (closely) the high quality end result.
-    - Allow for controlling level of details of the Navigator
-    - Allow saving to disk from the navigator window
-  - Control over far plane and near plane for DOF
-  - Deferred shading
-    - Deferred rendering which makes it possible to change coloring ...etc. very fast.
-    - Post processing (Shadows, Reflections/Transparency and DOF) as well as Lighting and gradient changes after the render.
-    - http://learnopengl.com/#!Advanced-Lighting/Deferred-Shading
+- Lighting - global illumination, approximation
+  - Implement different modes:
+    - Faster renders for preview and navigation through the scene
+      - Ambient occlusion
+      - Phong shading
+    - Very high quality for the end result render
+      - Photon mapping
+        - https://en.wikipedia.org/wiki/Photon_mapping
+- More realistic depth of field
+  - Use a realistic camera model, not a pinhole model
+    - “A Realistic Camera Model for Computer Graphics”, Craig Kolb, Don Mitchell, Pat Hanrahan [1995] http://dl.acm.org/citation.cfm?id=218463
+    - “Camera Models and Optical Systems Used in Computer Graphics: Part I, Object-Based Techniques”, https://people.eecs.berkeley.edu/~barsky/VisRendPapers/survey1.pdf
+    - “Camera Models and Optical Systems Used in Computer Graphics: Part II, Image-Based Techniques”, https://people.eecs.berkeley.edu/~barsky/VisRendPapers/survey2.pdf
+- Selectable rendering modes
+- It should be possible to configure the Navigator renderer so that it matches (closely) the high quality end result.
+  - Allow for controlling level of details of the Navigator
+  - Allow saving to disk from the navigator window
+- Control over far plane and near plane for DOF
+- Deferred shading
+  - Deferred rendering which makes it possible to change coloring ...etc. very fast.
+  - Post processing (Shadows, Reflections/Transparency and DOF) as well as Lighting and gradient changes after the render.
+  - http://learnopengl.com/#!Advanced-Lighting/Deferred-Shading
 
 ### User interface
 
