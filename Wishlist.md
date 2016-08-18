@@ -97,8 +97,7 @@
         - https://en.wikipedia.org/wiki/Photon_mapping
       - Voxel based
         - http://gigavoxels.imag.fr/WhatIsGigaVoxels.html
-        - Three Dimensional Fractal Exploration using a
-Scale-Adaptive Sparse Voxel Octree
+        - Three Dimensional Fractal Exploration using a Scale-Adaptive Sparse Voxel Octree
           - http://www.errollw.com/assets/eww23_part2_diss.pdf
       - Some kind of probabilistic method (Monte Carlo based)
         - http://www.fractalforums.com/programming/fast-fake-montecarlo-for-raymarching-(not-sure-what-to-call-it-yet)/
