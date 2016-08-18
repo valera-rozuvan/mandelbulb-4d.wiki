@@ -110,22 +110,22 @@
 
 ### User interface
 
-Minimalist look and feel if nothing complex is going on
-Cross platform UI toolkit
-https://github.com/ocornut/imgui
-UI skins (themes). The program look should be configurable.
-Imgui UI library can be made to use different themes.
-Soon imgui will have different color themes out of the box. See https://github.com/ocornut/imgui/issues/707 (also some older issues https://github.com/ocornut/imgui/issues/184 and https://github.com/ocornut/imgui/issues/438 )
-Node-based editor for hybrid formulas:
-https://github.com/ocornut/imgui/issues/306
-Navigator view:
-A switch to enable/disable camera-object collision checks.
-Allow for a multiple window workspace
-For those with multiple monitors this is a must
-Everything inside a windows can be rearranged (repositioned), or moved to another window
-UI should behave well on a high DPI monitor
-Everything should scale nicely
-Ideally, it should be possible to zoom out/in on any part of the interface
+- Minimalist look and feel if nothing complex is going on
+- Cross platform UI toolkit
+  - https://github.com/ocornut/imgui
+- UI skins (themes). The program look should be configurable.
+  - Imgui UI library can be made to use different themes.
+  - Soon imgui will have different color themes out of the box. See https://github.com/ocornut/imgui/issues/707 (also some older issues https://github.com/ocornut/imgui/issues/184 and https://github.com/ocornut/imgui/issues/438 )
+- Node-based editor for hybrid formulas:
+  - https://github.com/ocornut/imgui/issues/306
+- Navigator view:
+  - A switch to enable/disable camera-object collision checks.
+- Allow for a multiple window workspace
+  - For those with multiple monitors this is a must
+  - Everything inside a windows can be rearranged (repositioned), or moved to another window
+- UI should behave well on a high DPI monitor
+  - Everything should scale nicely
+  - Ideally, it should be possible to zoom out/in on any part of the interface
 
 
 Additional functionality
