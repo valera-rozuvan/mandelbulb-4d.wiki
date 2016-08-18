@@ -92,9 +92,18 @@
     - Faster renders for preview and navigation through the scene
       - Ambient occlusion
       - Phong shading
-    - Very high quality for the end result render
+    - Very high quality for the end result render. Several algorithms (far future of project):
       - Photon mapping
         - https://en.wikipedia.org/wiki/Photon_mapping
+      - Voxel based
+        - http://gigavoxels.imag.fr/WhatIsGigaVoxels.html
+        - Three Dimensional Fractal Exploration using a
+Scale-Adaptive Sparse Voxel Octree
+          - http://www.errollw.com/assets/eww23_part2_diss.pdf
+      - Some kind of probabilistic method (Monte Carlo based)
+        - http://www.fractalforums.com/programming/fast-fake-montecarlo-for-raymarching-(not-sure-what-to-call-it-yet)/
+      - Simple ray-marching with approximated lighting, shadows, and coloring
+        - http://blog.hvidtfeldts.net/index.php/2011/06/distance-estimated-3d-fractals-part-i/
 - More realistic depth of field
   - Use a realistic camera model, not a pinhole model
     - “A Realistic Camera Model for Computer Graphics”, Craig Kolb, Don Mitchell, Pat Hanrahan [1995] http://dl.acm.org/citation.cfm?id=218463
