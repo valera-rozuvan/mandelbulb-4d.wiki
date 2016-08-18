@@ -73,42 +73,42 @@
       - https://en.wikipedia.org/wiki/Fresnel_equations
   - Be able to apply different maps to different parts of an object
 
-Rendering
+### Rendering
 
-GPU support:
-When generating fractal data points, use GPU and CPU together.
-Use OpenGL GLSL for rendering simplified preview image. Needs to be real time to allow for exploration of scene (navigator).
-Should be able to run on different hardware. Will use OpenGL 3.2 since it is supported out of the box on latest Windows, Linux, and Mac OS X.
-When rendering high quality image, use GPU and CPU together.
-Some current state of the art things to consider:
-"Implementing a Practical Rendering System using GLSL" by T. Hachisuka (paper can be found on author’s web page http://www.ci.i.u-tokyo.ac.jp/~hachisuka/ ).
-https://launchpad.net/glsl-transform-feedback
-https://www.opengl.org/wiki/Transform_Feedback
-https://www.khronos.org/opencl/
-Lighting - global illumination, approximation
-Implement different modes:
-Faster renders for preview and navigation through the scene
-Ambient occlusion
-Phong shading
-Very high quality for the end result render
-Photon mapping
-https://en.wikipedia.org/wiki/Photon_mapping
-More realistic depth of field
-Use a realistic camera model, not a pinhole model
-“A Realistic Camera Model for Computer Graphics”, Craig Kolb, Don Mitchell, Pat Hanrahan [1995] http://dl.acm.org/citation.cfm?id=218463
-“Camera Models and Optical Systems Used in Computer Graphics: Part I, Object-Based Techniques”, https://people.eecs.berkeley.edu/~barsky/VisRendPapers/survey1.pdf
-“Camera Models and Optical Systems Used in Computer Graphics: Part II, Image-Based Techniques”, https://people.eecs.berkeley.edu/~barsky/VisRendPapers/survey2.pdf
-Selectable rendering modes
-It should be possible to configure the Navigator renderer so that it matches (closely) the high quality end result.
-Allow for controlling level of details of the Navigator
-Allow saving to disk from the navigator window
-Control over far plane and near plane for DOF
-Deferred shading
-Deferred rendering which makes it possible to change coloring ...etc. very fast.
-Post processing (Shadows, Reflections/Transparency and DOF) as well as Lighting and gradient changes after the render.
-http://learnopengl.com/#!Advanced-Lighting/Deferred-Shading
+- GPU support:
+  - When generating fractal data points, use GPU and CPU together.
+  - Use OpenGL GLSL for rendering simplified preview image. Needs to be real time to allow for exploration of scene (navigator).
+  - Should be able to run on different hardware. Will use OpenGL 3.2 since it is supported out of the box on latest Windows, Linux, and Mac OS X.
+  - When rendering high quality image, use GPU and CPU together.
+    - Some current state of the art things to consider:
+      - "Implementing a Practical Rendering System using GLSL" by T. Hachisuka (paper can be found on author’s web page http://www.ci.i.u-tokyo.ac.jp/~hachisuka/ ).
+      - https://launchpad.net/glsl-transform-feedback
+      - https://www.opengl.org/wiki/Transform_Feedback
+      - https://www.khronos.org/opencl/
+  - Lighting - global illumination, approximation
+    - Implement different modes:
+      - Faster renders for preview and navigation through the scene
+        - Ambient occlusion
+        - Phong shading
+      - Very high quality for the end result render
+        - Photon mapping
+          - https://en.wikipedia.org/wiki/Photon_mapping
+  - More realistic depth of field
+    - Use a realistic camera model, not a pinhole model
+      - “A Realistic Camera Model for Computer Graphics”, Craig Kolb, Don Mitchell, Pat Hanrahan [1995] http://dl.acm.org/citation.cfm?id=218463
+      - “Camera Models and Optical Systems Used in Computer Graphics: Part I, Object-Based Techniques”, https://people.eecs.berkeley.edu/~barsky/VisRendPapers/survey1.pdf
+      - “Camera Models and Optical Systems Used in Computer Graphics: Part II, Image-Based Techniques”, https://people.eecs.berkeley.edu/~barsky/VisRendPapers/survey2.pdf
+  - Selectable rendering modes
+  - It should be possible to configure the Navigator renderer so that it matches (closely) the high quality end result.
+    - Allow for controlling level of details of the Navigator
+    - Allow saving to disk from the navigator window
+  - Control over far plane and near plane for DOF
+  - Deferred shading
+    - Deferred rendering which makes it possible to change coloring ...etc. very fast.
+    - Post processing (Shadows, Reflections/Transparency and DOF) as well as Lighting and gradient changes after the render.
+    - http://learnopengl.com/#!Advanced-Lighting/Deferred-Shading
 
-User interface
+### User interface
 
 Minimalist look and feel if nothing complex is going on
 Cross platform UI toolkit
