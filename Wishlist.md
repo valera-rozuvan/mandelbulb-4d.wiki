@@ -25,54 +25,54 @@
       - http://wiki.polycount.com/wiki/Texture_types
   - Load texture maps with alpha channel using libpng
     - http://www.libpng.org/pub/png/libpng.html
-  - Support for lightmaps
-    - Lightmap wrapping
-  - Support for heightmaps
-  - Be able to load ".map" files for gradients
-  - Texture parameters. Support standard things from current 3D programs:
-    - Bump
-    - Displace
-    - Reflection
-    - Refraction
-    - Fresnel IOR
-      - http://forums.cgsociety.org/showthread.php?t=513458
-    - Mix multiple images
-    - Etc. ...
-  - Ability to precisely modify coordinates (position, rotation) for various scene objects:
-    - Lights
-    - Fractals, and non-fractal objects
-    - Camera
-    - Heightmaps
-    - Textures
+- Support for lightmaps
+  - Lightmap wrapping
+- Support for heightmaps
+- Be able to load ".map" files for gradients
+- Texture parameters. Support standard things from current 3D programs:
+  - Bump
+  - Displace
+  - Reflection
+  - Refraction
+  - Fresnel IOR
+    - http://forums.cgsociety.org/showthread.php?t=513458
+  - Mix multiple images
+  - Etc. ...
+- Ability to precisely modify coordinates (position, rotation) for various scene objects:
+  - Lights
+  - Fractals, and non-fractal objects
+  - Camera
+  - Heightmaps
+  - Textures
+  - Etc.
+- Easy controls for camera:
+  - Allow for easy reset of camera view angle to the basic directions (1, 0, 0), (0, 1, 0), etc.
+- Unlimited number of lights
+- Real global lights
+  - Lights that can cast parallel shadows
+  - Global illumination https://en.wikipedia.org/wiki/Global_illumination
+  - All of the common light sources from existing 3D systems http://blog.digitaltutors.com/understanding-different-light-types/ 
+    - Spot Lights
+    - Point Lights
+    - Area Lights
+    - Volume Light
     - Etc.
-  - Easy controls for camera:
-    - Allow for easy reset of camera view angle to the basic directions (1, 0, 0), (0, 1, 0), etc.
-  - Unlimited number of lights
-  - Real global lights
-    - Lights that can cast parallel shadows
-    - Global illumination https://en.wikipedia.org/wiki/Global_illumination
-    - All of the common light sources from existing 3D systems http://blog.digitaltutors.com/understanding-different-light-types/ 
-      - Spot Lights
-      - Point Lights
-      - Area Lights
-      - Volume Light
-      - Etc.
-  - Real-world atmospheric effects
-    - Sun
-    - Clouds
-    - Stars
-    - Snow
-    - Rain
-    - Fog
-    - Earth sky atmosphere
-  - Unlimited number of objects (fractals, and non-fractal objects)
-  - Different materials
-    - Reflection
-    - Refraction
-    - Fresnel
-      - http://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-shading/reflection-refraction-fresnel
-      - https://en.wikipedia.org/wiki/Fresnel_equations
-  - Be able to apply different maps to different parts of an object
+- Real-world atmospheric effects
+  - Sun
+  - Clouds
+  - Stars
+  - Snow
+  - Rain
+  - Fog
+  - Earth sky atmosphere
+- Unlimited number of objects (fractals, and non-fractal objects)
+- Different materials
+  - Reflection
+  - Refraction
+  - Fresnel
+    - http://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-shading/reflection-refraction-fresnel
+    - https://en.wikipedia.org/wiki/Fresnel_equations
+- Be able to apply different maps to different parts of an object
 
 
 ### Rendering
